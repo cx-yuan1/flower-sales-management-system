@@ -1,0 +1,39 @@
+/* 全局样式 - 攀枝花市鲜花销售系统 */
+:root {
+  --primary-color: #409EFF;
+  --bg-color: #f5f7fa;
+  --sidebar-bg: linear-gradient(180deg, #f0f4f8 0%, #f8f9fa 100%);
+  --card-bg: #ffffff;
+  --card-radius: 12px;
+  --btn-radius: 8px;
+  --menu-radius: 8px;
+  --card-shadow: 0 8px 32px rgba(31, 35, 41, 0.12);
+  --card-shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: #333;
+}
+
+/* 表格统一样式 - min-width, 移除 fixed */
+.el-table {
+  .el-table__header th {
+    min-width: 100px;
+  }
+  .el-table__body td {
+    min-width: 100px;
+  }
+}
+
+/* 列表右边空隙修复 */
+.el-table {
+  width: 100% !important;
+}
